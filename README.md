@@ -1,1 +1,1 @@
-# fruit_regconition_project
+# Vietnamese_Food_Recognition Project
